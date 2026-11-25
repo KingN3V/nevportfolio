@@ -223,7 +223,7 @@ export default function Home() {
             GitHub
           </a>
           <a
-            href="https://www.linkedin.com/in/neville-ken-786901262"
+            href="https://www.linkedin.com/in/nevilleken"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-2 underline underline-offset-4 hover:opacity-70"
