@@ -1,4 +1,6 @@
+import Image from "next/image";
 import ProjectCard from "@/components/ProjectCard";
+import portrait from "@/public/neville-portrait.png";
 import posSale from "@/public/projects/pos-sale.jpg";
 import posProducts from "@/public/projects/pos-products.jpg";
 import posBalances from "@/public/projects/pos-outstanding-balances.jpg";
@@ -32,23 +34,35 @@ export default function Home() {
         <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
       </nav>
-      <h1 className="mt-12 text-5xl font-medium leading-tight sm:mt-24 sm:text-6xl">
-        Neville Ken: Software Engineer
-      </h1>
-      <p className="mt-4 text-xs uppercase tracking-widest text-accent">
-        Backend systems and APIs
-      </p>
-      <p className="mt-4 text-lg text-muted">
-        I'm a computer science graduate based in Kenya. I build backend systems
-        and APIs, and I've shipped tools that businesses use every day.
-      </p>
-      <a
-        href="/Neville_Ken_CV.pdf"
-        download
-        className="mt-6 inline-block rounded border border-foreground/30 px-4 py-2"
-      >
-        Download CV
-      </a>
+      <div className="mt-12 flex flex-col-reverse gap-8 sm:mt-24 md:flex-row md:items-center md:justify-between">
+        <div>
+          <h1 className="text-5xl font-medium leading-tight sm:text-6xl">
+            Neville Ken: Software Engineer
+          </h1>
+          <p className="mt-4 text-xs uppercase tracking-widest text-accent">
+            Backend systems and APIs
+          </p>
+          <p className="mt-4 text-lg text-muted">
+            I'm a computer science graduate based in Kenya. I build backend
+            systems and APIs, and I've shipped tools that businesses use every
+            day.
+          </p>
+          <a
+            href="/Neville_Ken_CV.pdf"
+            download
+            className="mt-6 inline-block rounded border border-foreground/30 px-4 py-2"
+          >
+            Download CV
+          </a>
+        </div>
+        <Image
+          src={portrait}
+          alt="Portrait of Neville Ken"
+          loading="eager"
+          sizes="(min-width: 768px) 16rem, 10rem"
+          className="size-40 shrink-0 rounded-full bg-accent-light md:size-64"
+        />
+      </div>
       <section id="about" className="mt-24 scroll-mt-24">
         <p className="text-xs uppercase tracking-widest text-accent">
           Who I am
